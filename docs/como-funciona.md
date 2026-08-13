@@ -1,0 +1,3 @@
+# Como Funciona
+
+> TODO: preencher

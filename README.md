@@ -5,7 +5,7 @@ Coleção de prompts e chat modes para apoiar análise de requisitos, desenho de
 ## Como usar
 
 1. Abra a pasta `workflows/`.
-2. Escolha o workflow que corresponde ao problema real: requisito, API, defeito, cenário BDD ou avaliação de história.
+2. Escolha o workflow que corresponde ao problema real: requisito, API, defeito, caso de teste/cenário BDD ou avaliação de história.
 3. Copie o arquivo de instrução do workflow (`prompt.md`, `chatmode.md` ou variação equivalente) e cole na ferramenta de IA junto com o material real do projeto.
 4. Compare a resposta gerada com o arquivo de exemplo de saída do mesmo diretório.
 5. Revise o resultado com base no contexto do projeto, na regra de negócio e no que for exigido por quem testa.
@@ -25,7 +25,7 @@ No repositório atual, o nome do arquivo pode variar: `prompt.md`, `prompt(2).md
 - `analise-requisitos`: recebe uma história de usuário, requisito funcional ou documento de negócio e produz análise crítica, gaps, riscos e perguntas de validação.
 - `api-test-scenario-generator`: recebe documentação de API ou contrato de endpoint e gera cenários de teste em formato de tabela, incluindo casos válidos, negativos e de contrato.
 - `bug-report`: recebe uma descrição informal de defeito e transforma em um relatório estruturado com passos, resultado esperado, resultado obtido, evidências e severidade sugerida.
-- `gherkin`: recebe um requisito e transforma em cenários em sintaxe Gherkin, com feature, background, scenario, given/when/then e casos alternativos.
+- `casos-teste`: recebe uma história de usuário, requisito ou critérios de aceite e gera casos de teste em tabela, com ID, descrição, pré-condição e passos em Gherkin (dado/quando/e/então).
 - `invest`: recebe uma história de usuário e critérios de aceite e avalia os seis critérios da metodologia INVEST em tabela + justificativas + JSON.
 
 ## Ordem sugerida de uso
@@ -35,7 +35,7 @@ material de negócio / requisito
       ↓
 analise-requisitos      → identifica gaps, ambiguidades e perguntas
       ↓
-gherkin                 → transforma o requisito em cenários BDD
+casos-teste             → transforma o requisito em casos de teste / cenários Gherkin
       ↓
 invest                  → avalia a qualidade da história antes de desenvolvimento
 

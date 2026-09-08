@@ -9,7 +9,7 @@ O projeto segue um modelo de documentação por tarefas de QA, em que cada workf
 - análise de requisitos;
 - geração de cenários de teste de API;
 - documentação de bugs;
-- escrita de cenários Gherkin;
+- desenho de casos de teste e cenários em Gherkin;
 - avaliação de histórias com INVEST.
 
 Com isso, o repositório funciona como uma biblioteca de prompts reutilizáveis, em vez de um sistema de código executável.
@@ -28,7 +28,7 @@ qa-ai-workflows/
 │   ├── analise-requisitos/
 │   ├── api-test-scenario-generator/
 │   ├── bug-report/
-│   ├── gherkin/
+│   ├── casos-teste/
 │   └── invest/
 └── assets/
 ```
@@ -61,7 +61,7 @@ requisito
 	↓
 analise-requisitos
 	↓
-gherkin / invest
+casos-teste / invest
 	↓
 teste e validação
 	↓

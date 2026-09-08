@@ -9,7 +9,7 @@ O usuário entra na pasta [workflows](../workflows) e identifica qual etapa do p
 - análise de requisitos;
 - cenário de teste de API;
 - relatório de defeito;
-- cenário BDD em Gherkin;
+- casos de teste e cenários BDD em Gherkin;
 - avaliação de histórias com INVEST.
 
 ## 2. Copie o prompt
@@ -63,7 +63,7 @@ Os artefatos gerados por IA são úteis, mas não substituem a revisão humana. 
 O uso mais eficiente acontece em sequência:
 
 1. analisar requisitos;
-2. transformar em cenários Gherkin;
+2. transformar em casos de teste e cenários Gherkin;
 3. avaliar a qualidade da história com INVEST;
 4. gerar testes de API quando necessário;
 5. registrar defeitos com bug report quando surgir problema.
